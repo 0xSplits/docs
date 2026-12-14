@@ -1,11 +1,11 @@
 # Splits Protocol Docs
 
 > [!IMPORTANT]
-> **This site is no longer maintained.** The Splits protocol docs now live in [0xSplits/protocol](https://github.com/0xSplits/protocol): reference docs in [`docs/`](https://github.com/0xSplits/protocol/tree/main/docs) and step-by-step guides in [`guides/`](https://github.com/0xSplits/protocol/tree/main/guides). The content below is kept for reference.
+> **This site is no longer maintained.** The Splits protocol docs now live in [0xSplits/protocol](https://github.com/0xSplits/protocol): reference docs in [`docs/`](https://github.com/0xSplits/protocol/tree/main/docs) and step-by-step guides in [`guides/`](https://github.com/0xSplits/protocol/tree/main/guides). The site source in this repo is kept for reference.
 
 Documentation for the [Splits protocol](https://splits.org/protocol/), SDKs, and developer tools.
 
-The published site lives at [splits.org/protocol/docs](https://splits.org/protocol/docs). It explains how to use Splits' onchain revenue infrastructure, including payment splits, waterfalls, vesting, swappers, liquid splits, and the TypeScript SDK.
+The site was published at [splits.org/protocol/docs](https://splits.org/protocol/docs). It explains how to use Splits' onchain revenue infrastructure, including payment splits, waterfalls, vesting, swappers, liquid splits, and the TypeScript SDK.
 
 ## Contents
 
